@@ -1,5 +1,6 @@
 import Seo from "@/components/Seo";
 import { CallToAction, Download, PageHeader, Section, TextLink } from "@/components/Blocks";
+import { ArrowRight } from "lucide-react";
 import { evaluationHtml, getArticle } from "@/lib/content";
 import { downloads } from "@/lib/site";
 
@@ -27,6 +28,20 @@ const Evaluation = () => {
         <div className="mt-6">
           <Download {...downloads.evaluation} />
         </div>
+      </Section>
+
+      <Section title="Testing an AI assistant yourself" id="assistant-kit">
+        <p className="max-w-3xl">
+          Our AI Assistant Test Kit: 115 test messages and a scoring workbook for checking a customer-facing chat
+          assistant before customers meet it, with an India language pack and a pack for assistants that answer from a
+          business's documents. You run it yourself; it is a first check, not a certification.
+        </p>
+        <p className="mt-4">
+          <a href="https://gradtensor.gumroad.com/l/ai-assistant-test-kit" className="link inline-flex items-center gap-1.5 font-medium">
+            Get the kit on Gumroad
+            <ArrowRight size={16} aria-hidden="true" />
+          </a>
+        </p>
       </Section>
 
       <Section title="Testing an AI agent yourself" id="agent-kit">
