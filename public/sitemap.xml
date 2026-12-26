@@ -2,7 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.gradtensor.com/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.gradtensor.com/capability</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.gradtensor.com/evaluation</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation/vendor-readiness-check</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation/full-system-validation</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation/failure-diagnosis</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation/ongoing-release-testing</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation/cert-in-audit-readiness</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.gradtensor.com/evaluation/evaluation-engineering</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://www.gradtensor.com/agent-evaluation-kit</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://www.gradtensor.com/insights</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.gradtensor.com/insights/who-checks-the-ai</loc><lastmod>2026-12-20</lastmod></url>

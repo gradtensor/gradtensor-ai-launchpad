@@ -11,6 +11,7 @@ import Article from "@/pages/Article";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/NotFound";
+import ServiceDetail from "@/pages/ServiceDetail";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -27,6 +28,7 @@ const App = () => (
       <Route path="/" element={<Home />} />
       <Route path="/capability" element={<Capability />} />
       <Route path="/evaluation" element={<Evaluation />} />
+      <Route path="/evaluation/:slug" element={<ServiceDetail />} />
       <Route path="/agent-evaluation-kit" element={<AgentKitRun />} />
       <Route path="/insights" element={<Insights />} />
       <Route path="/insights/:slug" element={<Article />} />
