@@ -39,7 +39,7 @@ const Evaluation = () => {
         </ul>
       </Section>
 
-      <Section title="Test it yourself" id="products">
+      <Section title="Products" id="products">
         <ul className="grid gap-6 md:grid-cols-2">
           {products.map((p) => (
             <li key={p.name} className="card flex flex-col">
