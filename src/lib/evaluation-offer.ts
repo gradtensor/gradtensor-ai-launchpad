@@ -118,17 +118,9 @@ export const products: Product[] = [
   {
     name: "AI Assistant Test Kit",
     kind: "Digital product",
-    text: "115 test messages and a scoring workbook for checking a customer-facing chat assistant yourself, with an India language pack and a pack for assistants that answer from a business’s documents. A first check you run yourself, not a certification.",
+    text: "Find out whether your chatbot is ready for customers before a customer finds out for you. The kit gives you the messages that catch chatbots out: people trying to make it break its rules, asking for someone else’s details, describing an emergency, or asking about things you don’t sell. You send them, mark each reply, and get a clear verdict on what to fix. For anyone who builds or runs a chatbot for a business, on a website or on WhatsApp.",
     href: "https://gradtensor.gumroad.com/l/ai-assistant-test-kit",
     link: "Get the kit on Gumroad",
     external: true,
-  },
-  {
-    name: "Recorded agent test run",
-    kind: "Free",
-    text: "A recorded run of the try-it agent in our AI Agent Evaluation Kit, with every test, reply and tool call, so you can see how an agent is tested before it goes live.",
-    href: "/agent-evaluation-kit",
-    link: "See the recorded run",
-    external: false,
   },
 ];
