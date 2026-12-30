@@ -15,6 +15,7 @@ export const routes = [
   "/insights/can-you-prove-your-ai-is-safe",
   "/insights/ai-impact-spectrum",
   "/insights/can-ai-help-with-your-sustainability-numbers",
+  "/insights/your-ai-should-be-on-call-not-on-shift",
   "/about",
   "/contact",
 ];
